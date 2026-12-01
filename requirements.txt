@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+matplotlib
+joblib
+pytest
+# added later: fastapi, uvicorn, pydantic, streamlit, plotly
